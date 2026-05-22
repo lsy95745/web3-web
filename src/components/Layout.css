@@ -1,0 +1,35 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(ellipse at top, #1a1f35 0%, #0f1117 60%);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #2a2f3d;
+}
+
+.nav-brand {
+  font-weight: 600;
+  color: #e8eaed;
+  margin-right: auto;
+}
+
+.nav-link {
+  color: #9aa0a6;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.15s;
+}
+
+.nav-link:hover {
+  color: #e8eaed;
+}
+
+.nav-link.active {
+  color: #7c9cff;
+}
