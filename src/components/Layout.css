@@ -16,7 +16,10 @@
 .nav-brand {
   font-weight: 600;
   color: #e8eaed;
-  margin-right: auto;
+}
+
+.nav-wallet {
+  margin-left: auto;
 }
 
 .nav-link {

@@ -1,3 +1,4 @@
+import { AppKitButton } from '@reown/appkit/react'
 import { NavLink, Outlet } from 'react-router-dom'
 import './Layout.css'
 
@@ -14,6 +15,9 @@ export default function Layout() {
         >
           Home
         </NavLink>
+        <div className="nav-wallet">
+          <AppKitButton />
+        </div>
       </nav>
       <Outlet />
     </div>
