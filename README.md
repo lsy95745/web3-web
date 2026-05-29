@@ -37,3 +37,9 @@ src/
 ```
 
 路由：`/` 重定向至 `/home`。
+
+在web3-web项目中
+MyToken2612合约地址为 0x557c5d193Ee8ECAa4322262885814634f698d485
+TokenBank合约地址为 0x71cDff603110ea77f0663Ac8Ca1A5c7e9Aa197A8
+新建TokenBanky页面  调用合约TokenBank 里的permitDeposit在前端签名授权存款
+在TokenBank页面 新增功能 调用合约TokenBank里的depositWithPermit2在前端签名存款

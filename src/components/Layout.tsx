@@ -15,6 +15,14 @@ export default function Layout() {
         >
           Home
         </NavLink>
+        <NavLink
+          to="/token-bank"
+          className={({ isActive }) =>
+            isActive ? 'nav-link active' : 'nav-link'
+          }
+        >
+          TokenBank
+        </NavLink>
         <div className="nav-wallet">
           <AppKitButton />
         </div>
